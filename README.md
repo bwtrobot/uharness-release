@@ -1,6 +1,6 @@
 # UHarness Release
 
-公开分发 UHarness 桌面安装包与 core wheel 的发布仓（源码仍在私有仓 `bwtrobot/uharness`）。
+公开分发 UHarness 桌面安装包与 core wheel 的发布仓。
 
 ## 当前版本
 
