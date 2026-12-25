@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "latestVersion": "1.0.0",
+  "minSupportedVersion": "0.1.0",
+  "channel": "stable",
+  "releasedAt": "2026-12-25T01:36:02Z",
+  "releaseNotes": "UHarness v1.0.0 正式封版：跨平台桌面/容器/CI 底座、插件全链路与版本同步门禁。Windows/Linux 桌面安装包将在 GitHub Actions 账单恢复后补齐。",
+  "releasePageUrl": "https://github.com/bwtrobot/uharness-release/releases/tag/v1.0.0",
+  "artifacts": [
+    {
+      "kind": "desktop",
+      "platform": "darwin",
+      "arch": "arm64",
+      "filename": "UHarness_1.0.0_aarch64.dmg",
+      "url": "https://github.com/bwtrobot/uharness-release/releases/download/v1.0.0/UHarness_1.0.0_aarch64.dmg",
+      "sha256": "b59dec7969265597a3d437bf1ec4e40dc62e7eb76e0bd979bb58089678b8112b",
+      "sizeBytes": 163021010
+    },
+    {
+      "kind": "wheel",
+      "platform": "any",
+      "arch": "any",
+      "filename": "uharness-1.0.0-py3-none-any.whl",
+      "url": "https://github.com/bwtrobot/uharness-release/releases/download/v1.0.0/uharness-1.0.0-py3-none-any.whl",
+      "sha256": "f3751b23e48b709b6233bf030633b1a8987960c73c1ef384980c704e1b1e7877",
+      "sizeBytes": 2213257
+    }
+  ],
+  "pendingArtifacts": [
+    {
+      "kind": "desktop",
+      "platform": "windows",
+      "arch": "x64",
+      "formats": [
+        "msi",
+        "nsis"
+      ],
+      "status": "blocked_ci_billing"
+    },
+    {
+      "kind": "desktop",
+      "platform": "linux",
+      "arch": "x64",
+      "formats": [
+        "deb",
+        "AppImage"
+      ],
+      "status": "blocked_ci_billing"
+    },
+    {
+      "kind": "desktop",
+      "platform": "darwin",
+      "arch": "x86_64",
+      "formats": [
+        "dmg"
+      ],
+      "status": "not_built_on_this_host"
+    }
+  ]
+}
