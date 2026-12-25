@@ -3,12 +3,13 @@
   "latestVersion": "1.0.0",
   "minSupportedVersion": "0.1.0",
   "channel": "stable",
+  "publishedAt": "2026-12-25T01:36:02Z",
   "releasedAt": "2026-12-25T01:36:02Z",
   "releaseNotes": "UHarness v1.0.0 正式封版：跨平台桌面/容器/CI 底座、插件全链路与版本同步门禁。Windows/Linux 桌面安装包将在 GitHub Actions 账单恢复后补齐。",
   "releasePageUrl": "https://github.com/bwtrobot/uharness-release/releases/tag/v1.0.0",
   "artifacts": [
     {
-      "kind": "desktop",
+      "kind": "dmg",
       "platform": "darwin",
       "arch": "arm64",
       "filename": "UHarness_1.0.0_aarch64.dmg",
@@ -30,7 +31,7 @@
     {
       "kind": "desktop",
       "platform": "windows",
-      "arch": "x64",
+      "arch": "x86_64",
       "formats": [
         "msi",
         "nsis"
@@ -40,7 +41,7 @@
     {
       "kind": "desktop",
       "platform": "linux",
-      "arch": "x64",
+      "arch": "x86_64",
       "formats": [
         "deb",
         "AppImage"
