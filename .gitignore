@@ -6,4 +6,6 @@ releases/**/*.deb
 releases/**/*.AppImage
 releases/**/*.whl
 releases/**/*.zip
+__pycache__/
+*.pyc
 .DS_Store
